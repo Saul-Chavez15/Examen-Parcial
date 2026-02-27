@@ -1,0 +1,12 @@
+C:\Saúl 24815\Exmane Parcial\Exmane Parcial\bin\Debug\Exmane Parcial.exe.config
+C:\Saúl 24815\Exmane Parcial\Exmane Parcial\bin\Debug\Exmane Parcial.exe
+C:\Saúl 24815\Exmane Parcial\Exmane Parcial\bin\Debug\Exmane Parcial.pdb
+C:\Saúl 24815\Exmane Parcial\Exmane Parcial\bin\Debug\Exmane Parcial.xml
+C:\Saúl 24815\Exmane Parcial\Exmane Parcial\obj\Debug\Exmane Parcial.vbprojAssemblyReference.cache
+C:\Saúl 24815\Exmane Parcial\Exmane Parcial\obj\Debug\Exmane_Parcial.Form1.resources
+C:\Saúl 24815\Exmane Parcial\Exmane Parcial\obj\Debug\Exmane_Parcial.Resources.resources
+C:\Saúl 24815\Exmane Parcial\Exmane Parcial\obj\Debug\Exmane Parcial.vbproj.GenerateResource.cache
+C:\Saúl 24815\Exmane Parcial\Exmane Parcial\obj\Debug\Exmane Parcial.vbproj.CoreCompileInputs.cache
+C:\Saúl 24815\Exmane Parcial\Exmane Parcial\obj\Debug\Exmane Parcial.exe
+C:\Saúl 24815\Exmane Parcial\Exmane Parcial\obj\Debug\Exmane Parcial.xml
+C:\Saúl 24815\Exmane Parcial\Exmane Parcial\obj\Debug\Exmane Parcial.pdb
